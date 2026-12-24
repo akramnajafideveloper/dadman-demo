@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#a75639">
+  <meta name="description" content="دادمان؛ همراه حقوقی شما. دموی تعاملی خدمات حقوقی، مشاوره با وکیل و مدیریت پرونده با طراحی ویژه موبایل.">
+  <title>دادمان | همراه حقوقی شما</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preload" href="assets/Vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
+  <aside class="sidebar" aria-label="منوی اصلی">
+    <a href="#home" class="brand"><span class="brand-icon" data-icon="scale"></span><span>دادمان<small>همراه حقوقی شما</small></span></a>
+    <div class="sidebar-caption">فضای شخصی شما</div>
+    <nav class="side-nav">
+      <a href="#home" data-route="home"><span data-icon="home"></span>خانه<span class="nav-dot"></span></a>
+      <a href="#services" data-route="services"><span data-icon="grid"></span>خدمات حقوقی</a>
+      <a href="#lawyers" data-route="lawyers"><span data-icon="users"></span>وکلای دادمان</a>
+      <a href="#cases" data-route="cases"><span data-icon="folder"></span>پرونده‌های من<span class="nav-count" id="case-count">۲</span></a>
+      <a href="#messages" data-route="messages"><span data-icon="chat"></span>گفتگوها<span class="unread-dot"></span></a>
+      <a href="#calendar" data-route="calendar"><span data-icon="calendar"></span>تقویم و یادآورها</a>
+    </nav>
+    <div class="sidebar-caption second-caption">بیشتر در دادمان</div>
+    <nav class="side-nav secondary-nav">
+      <a href="#library" data-route="library"><span data-icon="book"></span>کتابخانه حقوقی</a>
+      <a href="#tools" data-route="tools"><span data-icon="calculator"></span>ابزارهای کاربردی</a>
+      <a href="#questions" data-route="questions"><span data-icon="question"></span>پرسش و پاسخ</a>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="help-card"><span class="help-icon" data-icon="headphones"></span><strong>در کنارتان هستیم</strong><p>برای پیدا کردن مسیر، کمک می‌خواهید؟</p><button class="text-button" data-action="support">گفتگو با پشتیبانی <span data-icon="arrow-left"></span></button></div>
+      <div class="sidebar-trust"><span data-icon="shield"></span><span>با خیال آسوده، قدم بردارید</span></div>
+    </div>
+  </aside>
+  <div class="app-shell">
+    <header class="topbar">
+      <a href="#home" class="brand mobile-brand"><span class="brand-icon" data-icon="scale"></span><span>دادمان</span></a>
+      <div class="topbar-context"><span>دادمان</span><span class="breadcrumb-divider">/</span><strong id="page-title">خانه</strong></div>
+      <form id="global-search" class="top-search" role="search"><span data-icon="search"></span><input aria-label="جستجو در دادمان" placeholder="جستجوی وکیل، خدمت یا موضوع حقوقی…"><kbd>↵</kbd></form>
+      <div class="topbar-actions"><button class="demo-tag" data-action="demo-options" aria-label="راهنمای نسخه نمایشی">نسخه نمایشی</button><button class="icon-button notification-button" data-action="notifications" aria-label="اعلان‌ها"><span data-icon="bell"></span><i></i></button><span class="topbar-separator"></span><button class="account-button" data-action="account" aria-label="حساب کاربری"><span class="avatar avatar-small" id="header-avatar">م</span><span class="account-name" id="header-name">مهدی عزیز</span><span class="account-chevron" data-icon="chevron-down"></span></button></div>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="site-footer"><a href="#home" class="footer-brand">دادمان<span>حق شما، دغدغه ماست.</span></a><span>نسخه نمایشی · اطلاعات، وکلا و مبالغ نمونه‌اند.</span><button data-action="about" class="text-button">درباره این نسخه <span data-icon="arrow-up-left"></span></button></footer>
+  </div>
+  <nav class="bottom-nav" aria-label="دسترسی سریع موبایل">
+    <a href="#home" data-route="home"><span data-icon="home"></span><span>خانه</span></a>
+    <a href="#services" data-route="services"><span data-icon="grid"></span><span>خدمات</span></a>
+    <a href="#lawyers" data-route="lawyers"><span data-icon="users"></span><span>وکلا</span></a>
+    <a href="#cases" data-route="cases"><span data-icon="folder"></span><span>پرونده‌ها</span></a>
+    <a href="#account" data-route="account"><span data-icon="user"></span><span>حساب من</span></a>
+  </nav>
+  <div id="modal-root"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

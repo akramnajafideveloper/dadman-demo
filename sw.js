@@ -1,0 +1,6 @@
+const cachePrefix = `dadman-demo-${new URL(self.registration.scope).pathname}-`;
+const cacheName = `${cachePrefix}v1`;
+const appAssets = ['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./assets/icon.svg','./assets/Vazirmatn.woff2','./assets/hero.jpg','./assets/lawyer-1.jpg','./assets/lawyer-2.jpg','./assets/lawyer-3.jpg','./assets/lawyer-4.jpg','./assets/lawyer-5.jpg','./assets/lawyer-6.jpg','./assets/article.jpg'];
+self.addEventListener('install',event=>{event.waitUntil(caches.open(cacheName).then(cache=>cache.addAll(appAssets)).then(()=>self.skipWaiting()));});
+self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(names=>Promise.all(names.filter(name=>name.startsWith(cachePrefix)&&name!==cacheName).map(name=>caches.delete(name)))).then(()=>self.clients.claim()));});
+self.addEventListener('fetch',event=>{if(event.request.method!=='GET'||new URL(event.request.url).origin!==self.location.origin)return;event.respondWith(fetch(event.request).then(response=>{if(response.ok){const copy=response.clone();caches.open(cacheName).then(cache=>cache.put(event.request,copy));}return response;}).catch(()=>caches.match(event.request).then(response=>response||(event.request.mode==='navigate'?caches.match('./index.html'):Response.error()))));});
